@@ -1,15 +1,15 @@
-def fib(n):
+def fibonacci(n):
     """生成斐波那契数列的前 n 项"""
-    result = []
+    fib_list = []
     a, b = 0, 1
     for _ in range(n):
-        result.append(a)
+        fib_list.append(a)
         a, b = b, a + b
-    return result
+    return fib_list
 
 
 if __name__ == "__main__":
     n = 10
-    sequence = fib(n)
+    result = fibonacci(n)
     print(f"斐波那契数列前 {n} 项：")
-    print(sequence)
+    print(result)

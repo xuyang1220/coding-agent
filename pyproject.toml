@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adsagent"
+version = "0.1.0"
+description = "A small Claude-powered coding agent for the ads-decision-platform repo."
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic>=0.40.0",
+]
+
+[project.scripts]
+adsagent = "adsagent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["adsagent*"]
