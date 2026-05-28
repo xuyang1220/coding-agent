@@ -13,6 +13,9 @@ from anthropic import Anthropic, APIError
 from .prompts import SYSTEM_PROMPT
 from .tools import READ_TOOLS, TOOL_SCHEMAS, WRITE_TOOLS, Sandbox, dispatch
 
+from dotenv import load_dotenv
+load_dotenv()                    # 自动读 .env
+
 # ANSI colors. Keep it light — readable in both light and dark terminals.
 DIM = "\033[2m"
 BOLD = "\033[1m"
